@@ -1,0 +1,8 @@
+SeleniumPracticeST\pageObjects\OrdersPage.class
+SeleniumPracticeST\pageObjects\LandingPage.class
+SeleniumPracticeST\Resources\ExtentReporterNG.class
+SeleniumPracticeST\pageObjects\CheckoutPage.class
+SeleniumPracticeST\AbstractComponents\AbstractClass.class
+SeleniumPracticeST\pageObjects\CartPage.class
+SeleniumPracticeST\pageObjects\ConfirmationPage.class
+SeleniumPracticeST\pageObjects\ProductCatalogue.class

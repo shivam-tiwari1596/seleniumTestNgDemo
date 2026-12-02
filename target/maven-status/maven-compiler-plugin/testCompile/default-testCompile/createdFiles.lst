@@ -1,0 +1,6 @@
+SeleniumPracticeST\Test\StandAloneTest2.class
+SeleniumPracticeST\TestComponents\BaseTest.class
+SeleniumPracticeST\Test\SubmitOrderTest.class
+SeleniumPracticeST\Test\ErrorValidationTest.class
+SeleniumPracticeST\TestComponents\Retry.class
+SeleniumPracticeST\TestComponents\Listeners.class
